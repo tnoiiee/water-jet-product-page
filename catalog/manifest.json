@@ -1,0 +1,202 @@
+[
+  {
+    "file": "assembly-iso.webp",
+    "w": 883,
+    "h": 657,
+    "alpha": true,
+    "catalogPage": 1,
+    "part": null
+  },
+  {
+    "file": "axis-y-photo.webp",
+    "w": 597,
+    "h": 1464,
+    "alpha": false,
+    "catalogPage": 2,
+    "part": "WC-V1-01-00"
+  },
+  {
+    "file": "axis-y-render.webp",
+    "w": 582,
+    "h": 389,
+    "alpha": true,
+    "catalogPage": 2,
+    "part": "WC-V1-01-00"
+  },
+  {
+    "file": "axis-x-photo.webp",
+    "w": 1464,
+    "h": 570,
+    "alpha": false,
+    "catalogPage": 3,
+    "part": "WC-V1-01-00"
+  },
+  {
+    "file": "axis-x-render.webp",
+    "w": 582,
+    "h": 389,
+    "alpha": true,
+    "catalogPage": 3,
+    "part": "WC-V1-01-00"
+  },
+  {
+    "file": "lance-bushing-brass.webp",
+    "w": 164,
+    "h": 157,
+    "alpha": false,
+    "catalogPage": 4,
+    "part": "WC-V1-02-00"
+  },
+  {
+    "file": "lance-spring.webp",
+    "w": 171,
+    "h": 801,
+    "alpha": false,
+    "catalogPage": 4,
+    "part": "WC-V1-02-00"
+  },
+  {
+    "file": "lance-tube-render.webp",
+    "w": 117,
+    "h": 713,
+    "alpha": true,
+    "catalogPage": 4,
+    "part": "WC-V1-02-00"
+  },
+  {
+    "file": "ball-photo-pair.webp",
+    "w": 846,
+    "h": 426,
+    "alpha": false,
+    "catalogPage": 5,
+    "part": "WC-V1-04-00"
+  },
+  {
+    "file": "ball-parts-photo.webp",
+    "w": 391,
+    "h": 408,
+    "alpha": false,
+    "catalogPage": 5,
+    "part": "WC-V1-04-00"
+  },
+  {
+    "file": "ball-render.webp",
+    "w": 536,
+    "h": 535,
+    "alpha": true,
+    "catalogPage": 5,
+    "part": "WC-V1-04-00"
+  },
+  {
+    "file": "hose-install-photo.webp",
+    "w": 504,
+    "h": 790,
+    "alpha": false,
+    "catalogPage": 6,
+    "part": null
+  },
+  {
+    "file": "hose-render.webp",
+    "w": 387,
+    "h": 534,
+    "alpha": true,
+    "catalogPage": 6,
+    "part": null
+  },
+  {
+    "file": "nozzle-render.webp",
+    "w": 653,
+    "h": 515,
+    "alpha": true,
+    "catalogPage": 7,
+    "part": null
+  },
+  {
+    "file": "nozzle-08-front.webp",
+    "w": 217,
+    "h": 220,
+    "alpha": false,
+    "catalogPage": 7,
+    "part": null
+  },
+  {
+    "file": "nozzle-10-front.webp",
+    "w": 217,
+    "h": 218,
+    "alpha": false,
+    "catalogPage": 7,
+    "part": null
+  },
+  {
+    "file": "nozzle-12-front.webp",
+    "w": 217,
+    "h": 210,
+    "alpha": false,
+    "catalogPage": 7,
+    "part": null
+  },
+  {
+    "file": "nozzle-14-front.webp",
+    "w": 219,
+    "h": 209,
+    "alpha": false,
+    "catalogPage": 7,
+    "part": null
+  },
+  {
+    "file": "nozzle-08-side.webp",
+    "w": 319,
+    "h": 204,
+    "alpha": false,
+    "catalogPage": 7,
+    "part": null
+  },
+  {
+    "file": "nozzle-10-side.webp",
+    "w": 313,
+    "h": 204,
+    "alpha": false,
+    "catalogPage": 7,
+    "part": null
+  },
+  {
+    "file": "nozzle-12-side.webp",
+    "w": 346,
+    "h": 200,
+    "alpha": false,
+    "catalogPage": 7,
+    "part": null
+  },
+  {
+    "file": "nozzle-14-side.webp",
+    "w": 340,
+    "h": 200,
+    "alpha": false,
+    "catalogPage": 7,
+    "part": null
+  },
+  {
+    "file": "ball-housing-render.webp",
+    "w": 1185,
+    "h": 748,
+    "alpha": true,
+    "catalogPage": 8,
+    "part": "WC-V1-06-00"
+  },
+  {
+    "file": "guidance-plate-render.webp",
+    "w": 672,
+    "h": 636,
+    "alpha": true,
+    "catalogPage": 9,
+    "part": "WC-V1-03-00"
+  },
+  {
+    "file": "holder-render.webp",
+    "w": 1301,
+    "h": 876,
+    "alpha": true,
+    "catalogPage": 10,
+    "part": "WC-V1-05-00"
+  }
+]
